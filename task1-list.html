@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Lists</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        hr {
+            border: 1px solid blue;
+        }
+
+        ol, ul {
+            line-height: 2;
+        }
+
+        dl {
+            line-height: 1.8;
+        }
+
+        dt {
+            color: darkred;
+            font-weight: bold;
+        }
+
+        dd {
+            color: #444;
+        }
+
+        li:hover {
+            color: blue;
+        }
+
+        .section {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 1px solid lightgray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="section">
+        <h1>Ordered List</h1>
+        <hr>
+
+        <ol>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>Java</li>
+        </ol>
+    </div>
+
+    <div class="section">
+        <h1>Unordered List</h1>
+        <hr>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React JS</li>
+            <li>Angular JS</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h1>Description List</h1>
+        <hr>
+
+        <dl>
+            <dt>HTML:</dt>
+            <dd>HTML stands for HyperText Markup Language. It is used to create web page structure.</dd>
+
+            <dt>CSS:</dt>
+            <dd>CSS stands for Cascading Style Sheets. It is used to add colors and styles to web pages.</dd>
+
+            <dt>JavaScript:</dt>
+            <dd>JavaScript is a programming language used to create dynamic and interactive web pages.</dd>
+        </dl>
+    </div>
+
+    <div class="section">
+        <h1>Nested List</h1>
+        <hr>
+
+        <ol>
+            <li>Name: Ravi</li>
+            <li>Roll No: 26CSE007</li>
+            <li>Course: .NET</li>
+
+            <li>Skills:
+                <ul>
+                    <li>Web Technologies
+                        <ul>
+                            <li>HTML & CSS</li>
+                            <li>JavaScript</li>
+                            <li>Angular JS</li>
+                            <li>React JS</li>
+                        </ul>
+                    </li>
+
+                    <li>Programming Languages
+                        <ul>
+                            <li>Python</li>
+                            <li>C#</li>
+                            <li>Ruby</li>
+                            <li>Dart</li>
+                        </ul>
+                    </li>
+
+                    <li>Database
+                        <ul>
+                            <li>MongoDB</li>
+                            <li>MySQL</li>
+                            <li>Cassandra</li>
+                            <li>PostgreSQL</li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+        </ol>
+    </div>
+
+</body>
+</html>
