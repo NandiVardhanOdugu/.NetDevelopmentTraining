@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Information</title>
+
+    <style>
+
+        /* 1. Universal Selector */
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background-color: #f0f4f8;
+            color: #333333;
+        }
+
+        /* 2. Element Selector */
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* 3. ID Selector */
+        #main-heading {
+            color: #ffffff;
+            background-color: #173b70;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* 4. Class Selector */
+        .course-box {
+            background-color: white;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        /* 5. Grouping Selector */
+        h1, h2 {
+            font-weight: bold;
+        }
+
+        /* 6. Descendant Selector */
+        div p {
+            color: #444444;
+        }
+
+        /* 7. Child Selector */
+        .course-box > p {
+            font-style: italic;
+        }
+
+        /* 8. Adjacent Sibling Selector */
+        h2 + p {
+            color: #087f5b;
+        }
+
+        /* 9. General Sibling Selector */
+        h2 ~ p {
+            letter-spacing: 0.5px;
+        }
+
+        /* 10. Attribute Selector */
+        input[type="text"] {
+            border: 2px solid #2874a6;
+            padding: 10px;
+            width: 100%;
+        }
+
+        /* 11. Pseudo-class Selectors */
+
+        button:hover {
+            background-color: #173b70;
+            color: white;
+            cursor: pointer;
+        }
+
+        input:focus {
+            outline: 2px solid orange;
+        }
+
+        li:first-child {
+            color: green;
+            font-weight: bold;
+        }
+
+        li:last-child {
+            color: red;
+        }
+
+        li:nth-child(2) {
+            background-color: #eaf2f8;
+        }
+
+        /* 12. Pseudo-elements */
+
+        .description::first-letter {
+            font-size: 30px;
+            color: blue;
+            font-weight: bold;
+        }
+
+        .description::first-line {
+            font-weight: bold;
+        }
+
+        .course-box h2::before {
+            content: "📘 ";
+        }
+
+        .course-box h2::after {
+            content: " ✓";
+            color: green;
+        }
+
+        /* Additional Styling */
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 15px;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            padding: 8px;
+        }
+
+        input {
+            margin: 8px 0 15px;
+            padding: 10px;
+        }
+
+        input[type="email"],
+        input[type="number"] {
+            width: 100%;
+            border: 1px solid #999;
+        }
+
+        button {
+            background-color: #2874a6;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 5px;
+            margin-right: 10px;
+        }
+
+        a {
+            color: #1565c0;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #173b70;
+            color: white;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Course Heading -->
+    <h1 id="main-heading">Welcome to Our Course Information Page</h1>
+
+    <div class="container">
+
+        <!-- Course Description -->
+        <div class="course-box">
+            <h2>Web Development Course</h2>
+
+            <p class="description">
+                Learn HTML, CSS and JavaScript.
+                Develop your skills and create modern websites.
+            </p>
+
+            <p>
+                This course is suitable for beginners who want to
+                become professional web developers.
+            </p>
+
+            <a href="https://developer.mozilla.org/">
+                Learn More
+            </a>
+        </div>
+
+        <!-- Course List -->
+        <div class="course-box">
+            <h2>Courses Available</h2>
+
+            <ul>
+                <li>HTML - Structure of Webpages</li>
+                <li>CSS - Styling Webpages</li>
+                <li>JavaScript - Adding Functionality</li>
+                <li>React - Frontend Development</li>
+            </ul>
+        </div>
+
+        <!-- Student Details -->
+        <div class="course-box">
+            <h2>Student Details</h2>
+
+            <p>Enter your details below:</p>
+
+            <form>
+                <label>Student Name:</label>
+                <input type="text" placeholder="Enter your name">
+
+                <label>Email Address:</label>
+                <input type="email" placeholder="Enter your email">
+
+                <label>Roll Number:</label>
+                <input type="number" placeholder="Enter roll number">
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </form>
+        </div>
+
+        <!-- Registration -->
+        <div class="course-box">
+            <h2>Course Registration</h2>
+
+            <p>Register now to start learning with us!</p>
+
+            <button type="button">Register Now</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Course Information Page | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
